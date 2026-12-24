@@ -1,0 +1,778 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 795" width="1210" height="795" role="img" aria-labelledby="title desc">
+<title id="title">Penguin bill length and depth by species</title>
+<desc id="desc">The pooled regression slopes down. The three separate lines slope up. Both panels show the same complete bill measurements.</desc>
+<rect width="1210" height="795" fill="#fafbf9"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="43" y="40" font-size="15" fill="#047368" font-weight="700" text-anchor="start">PALMER ARCHIPELAGO     /     2007–2009</text>
+<text x="1166" y="40" font-size="15" fill="#485e71" font-weight="700" text-anchor="end">342 COMPLETE PAIRS     /     3 SPECIES</text>
+<text x="41" y="92" font-size="33" fill="#172f46" font-weight="700" text-anchor="start">Longer bills, deeper bills? It depends on the comparison.</text>
+<text x="43" y="129" font-size="18" fill="#485e71" font-weight="400" text-anchor="start">Each panel shows the same penguins. Only the grouping of the fitted lines changes.</text>
+<circle cx="47.00" cy="164.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie</title></circle>
+<text x="61" y="170" font-size="16" fill="#047d71" font-weight="700" text-anchor="start">Adélie  ·  151</text>
+<circle cx="272.00" cy="164.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap</title></circle>
+<text x="286" y="170" font-size="16" fill="#b74712" font-weight="700" text-anchor="start">Chinstrap  ·  68</text>
+<circle cx="497.00" cy="164.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo</title></circle>
+<text x="511" y="170" font-size="16" fill="#5650ac" font-weight="700" text-anchor="start">Gentoo  ·  123</text>
+<text x="1166" y="170" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">Slope = mm of bill depth per mm of length</text>
+<text x="86" y="218" font-size="21" fill="#172f46" font-weight="700" text-anchor="start">All species pooled</text>
+<rect x="86" y="245" width="496" height="310" fill="white"/>
+<line x1="86.00" y1="245.00" x2="86.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="86.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">30</text>
+<line x1="163.50" y1="245.00" x2="163.50" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="163.5" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">35</text>
+<line x1="241.00" y1="245.00" x2="241.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="241.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">40</text>
+<line x1="318.50" y1="245.00" x2="318.50" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="318.5" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">45</text>
+<line x1="396.00" y1="245.00" x2="396.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="396.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">50</text>
+<line x1="473.50" y1="245.00" x2="473.50" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="473.5" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">55</text>
+<line x1="551.00" y1="245.00" x2="551.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="551.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">60</text>
+<line x1="86.00" y1="555.00" x2="582.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="74" y="560" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">12</text>
+<line x1="86.00" y1="493.00" x2="582.00" y2="493.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="74" y="498" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">14</text>
+<line x1="86.00" y1="431.00" x2="582.00" y2="431.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="74" y="436" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">16</text>
+<line x1="86.00" y1="369.00" x2="582.00" y2="369.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="74" y="374" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">18</text>
+<line x1="86.00" y1="307.00" x2="582.00" y2="307.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="74" y="312" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">20</text>
+<line x1="86.00" y1="245.00" x2="582.00" y2="245.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="74" y="250" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">22</text>
+<text x="334" y="609" font-size="16" fill="#485e71" font-weight="400" text-anchor="middle">Bill length (mm)</text>
+<text transform="translate(35,400) rotate(-90)" text-anchor="middle" font-size="16" fill="#485e71">Bill depth (mm)</text>
+<circle cx="227.05" cy="347.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.1 × 18.7 mm</title></circle>
+<circle cx="233.25" cy="387.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.5 × 17.4 mm</title></circle>
+<circle cx="245.65" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.3 × 18.0 mm</title></circle>
+<circle cx="189.85" cy="328.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.7 × 19.3 mm</title></circle>
+<circle cx="230.15" cy="288.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.3 × 20.6 mm</title></circle>
+<circle cx="223.95" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.9 × 17.8 mm</title></circle>
+<circle cx="228.60" cy="319.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.2 × 19.6 mm</title></circle>
+<circle cx="149.55" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 34.1 × 18.1 mm</title></circle>
+<circle cx="272.00" cy="300.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.0 × 20.2 mm</title></circle>
+<circle cx="206.90" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.8 × 17.1 mm</title></circle>
+<circle cx="206.90" cy="390.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.8 × 17.3 mm</title></circle>
+<circle cx="258.05" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 41.1 × 17.6 mm</title></circle>
+<circle cx="219.30" cy="269.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.6 × 21.2 mm</title></circle>
+<circle cx="157.30" cy="272.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 34.6 × 21.1 mm</title></circle>
+<circle cx="188.30" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.6 × 17.8 mm</title></circle>
+<circle cx="220.85" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.7 × 19.0 mm</title></circle>
+<circle cx="279.75" cy="285.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.5 × 20.7 mm</title></circle>
+<circle cx="154.20" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 34.4 × 18.4 mm</title></circle>
+<circle cx="334.00" cy="260.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 46.0 × 21.5 mm</title></circle>
+<circle cx="206.90" cy="359.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.8 × 18.3 mm</title></circle>
+<circle cx="205.35" cy="347.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.7 × 18.7 mm</title></circle>
+<circle cx="177.45" cy="331.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 35.9 × 19.2 mm</title></circle>
+<circle cx="213.10" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.2 × 18.1 mm</title></circle>
+<circle cx="222.40" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.8 × 17.2 mm</title></circle>
+<circle cx="168.15" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 35.3 × 18.9 mm</title></circle>
+<circle cx="250.30" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.6 × 18.6 mm</title></circle>
+<circle cx="248.75" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.5 × 17.9 mm</title></circle>
+<circle cx="208.45" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.9 × 18.6 mm</title></circle>
+<circle cx="248.75" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.5 × 18.9 mm</title></circle>
+<circle cx="233.25" cy="409.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.5 × 16.7 mm</title></circle>
+<circle cx="197.60" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.2 × 18.1 mm</title></circle>
+<circle cx="233.25" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.5 × 17.8 mm</title></circle>
+<circle cx="254.95" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.9 × 18.9 mm</title></circle>
+<circle cx="185.20" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.4 × 17.0 mm</title></circle>
+<circle cx="228.60" cy="272.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.2 × 21.1 mm</title></circle>
+<circle cx="222.40" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.8 × 20.0 mm</title></circle>
+<circle cx="275.10" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.2 × 18.5 mm</title></circle>
+<circle cx="203.80" cy="328.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.6 × 19.3 mm</title></circle>
+<circle cx="237.90" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.8 × 19.1 mm</title></circle>
+<circle cx="186.75" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.5 × 18.0 mm</title></circle>
+<circle cx="253.40" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.8 × 18.4 mm</title></circle>
+<circle cx="179.00" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.0 × 18.5 mm</title></circle>
+<circle cx="304.55" cy="316.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 44.1 × 19.7 mm</title></circle>
+<circle cx="194.50" cy="403.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.0 × 16.9 mm</title></circle>
+<circle cx="234.80" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.6 × 18.8 mm</title></circle>
+<circle cx="258.05" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 41.1 × 19.0 mm</title></circle>
+<circle cx="202.25" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.5 × 18.9 mm</title></circle>
+<circle cx="179.00" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.0 × 17.9 mm</title></circle>
+<circle cx="276.65" cy="269.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.3 × 21.2 mm</title></circle>
+<circle cx="234.80" cy="378.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.6 × 17.7 mm</title></circle>
+<circle cx="242.55" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.1 × 18.9 mm</title></circle>
+<circle cx="163.50" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.0 × 17.9 mm</title></circle>
+<circle cx="272.00" cy="322.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.0 × 19.5 mm</title></circle>
+<circle cx="155.75" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 34.5 × 18.1 mm</title></circle>
+<circle cx="262.70" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.4 × 18.6 mm</title></circle>
+<circle cx="225.50" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.0 × 17.5 mm</title></circle>
+<circle cx="250.30" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.6 × 18.8 mm</title></circle>
+<circle cx="186.75" cy="412.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.5 × 16.6 mm</title></circle>
+<circle cx="203.80" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.6 × 19.1 mm</title></circle>
+<circle cx="174.35" cy="403.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.7 × 16.9 mm</title></circle>
+<circle cx="261.15" cy="272.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.3 × 21.1 mm</title></circle>
+<circle cx="203.80" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.6 × 17.0 mm</title></circle>
+<circle cx="258.05" cy="362.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.1 × 18.2 mm</title></circle>
+<circle cx="185.20" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.4 × 17.1 mm</title></circle>
+<circle cx="265.80" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.6 × 18.0 mm</title></circle>
+<circle cx="171.25" cy="424.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.5 × 16.2 mm</title></circle>
+<circle cx="258.05" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.1 × 19.1 mm</title></circle>
+<circle cx="177.45" cy="412.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.9 × 16.6 mm</title></circle>
+<circle cx="268.90" cy="325.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.8 × 19.4 mm</title></circle>
+<circle cx="140.25" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 33.5 × 19.0 mm</title></circle>
+<circle cx="236.35" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.7 × 18.4 mm</title></circle>
+<circle cx="234.80" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.6 × 17.2 mm</title></circle>
+<circle cx="330.90" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 45.8 × 18.9 mm</title></circle>
+<circle cx="171.25" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.5 × 17.5 mm</title></circle>
+<circle cx="284.40" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.8 × 18.5 mm</title></circle>
+<circle cx="254.95" cy="406.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.9 × 16.8 mm</title></circle>
+<circle cx="197.60" cy="325.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.2 × 19.4 mm</title></circle>
+<circle cx="182.10" cy="427.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.2 × 16.1 mm</title></circle>
+<circle cx="273.55" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.1 × 19.1 mm</title></circle>
+<circle cx="157.30" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 34.6 × 17.2 mm</title></circle>
+<circle cx="285.95" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.9 × 17.6 mm</title></circle>
+<circle cx="189.85" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.7 × 18.8 mm</title></circle>
+<circle cx="165.05" cy="325.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.1 × 19.4 mm</title></circle>
+<circle cx="199.15" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.3 × 17.8 mm</title></circle>
+<circle cx="261.15" cy="297.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.3 × 20.3 mm</title></circle>
+<circle cx="183.65" cy="322.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.3 × 19.5 mm</title></circle>
+<circle cx="192.95" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.9 × 18.6 mm</title></circle>
+<circle cx="214.65" cy="331.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 38.3 × 19.2 mm</title></circle>
+<circle cx="223.95" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 38.9 × 18.8 mm</title></circle>
+<circle cx="174.35" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.7 × 18.0 mm</title></circle>
+<circle cx="258.05" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.1 × 18.1 mm</title></circle>
+<circle cx="148.00" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 34.0 × 17.1 mm</title></circle>
+<circle cx="234.80" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.6 × 18.1 mm</title></circle>
+<circle cx="182.10" cy="390.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.2 × 17.3 mm</title></circle>
+<circle cx="253.40" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.8 × 18.9 mm</title></circle>
+<circle cx="211.55" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 38.1 × 18.6 mm</title></circle>
+<circle cx="245.65" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.3 × 18.5 mm</title></circle>
+<circle cx="134.05" cy="427.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 33.1 × 16.1 mm</title></circle>
+<circle cx="290.60" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 43.2 × 18.5 mm</title></circle>
+<circle cx="163.50" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.0 × 17.9 mm</title></circle>
+<circle cx="256.50" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.0 × 20.0 mm</title></circle>
+<circle cx="205.35" cy="431.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.7 × 16.0 mm</title></circle>
+<circle cx="206.90" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.8 × 20.0 mm</title></circle>
+<circle cx="208.45" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.9 × 18.6 mm</title></circle>
+<circle cx="236.35" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.7 × 18.9 mm</title></circle>
+<circle cx="219.30" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.6 × 17.2 mm</title></circle>
+<circle cx="213.10" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.2 × 20.0 mm</title></circle>
+<circle cx="211.55" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.1 × 17.0 mm</title></circle>
+<circle cx="290.60" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 43.2 × 19.0 mm</title></circle>
+<circle cx="211.55" cy="415.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.1 × 16.5 mm</title></circle>
+<circle cx="327.80" cy="297.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 45.6 × 20.3 mm</title></circle>
+<circle cx="236.35" cy="378.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.7 × 17.7 mm</title></circle>
+<circle cx="275.10" cy="322.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 42.2 × 19.5 mm</title></circle>
+<circle cx="234.80" cy="285.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.6 × 20.7 mm</title></circle>
+<circle cx="282.85" cy="359.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 42.7 × 18.3 mm</title></circle>
+<circle cx="219.30" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.6 × 17.0 mm</title></circle>
+<circle cx="199.15" cy="291.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.3 × 20.5 mm</title></circle>
+<circle cx="174.35" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.7 × 17.0 mm</title></circle>
+<circle cx="258.05" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.1 × 18.6 mm</title></circle>
+<circle cx="182.10" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.2 × 17.2 mm</title></circle>
+<circle cx="205.35" cy="313.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.7 × 19.8 mm</title></circle>
+<circle cx="244.10" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.2 × 17.0 mm</title></circle>
+<circle cx="262.70" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.4 × 18.5 mm</title></circle>
+<circle cx="166.60" cy="434.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.2 × 15.9 mm</title></circle>
+<circle cx="250.30" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.6 × 19.0 mm</title></circle>
+<circle cx="222.40" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.8 × 17.6 mm</title></circle>
+<circle cx="264.25" cy="359.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.5 × 18.3 mm</title></circle>
+<circle cx="225.50" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.0 × 17.1 mm</title></circle>
+<circle cx="304.55" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 44.1 × 18.0 mm</title></circle>
+<circle cx="217.75" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.5 × 17.9 mm</title></circle>
+<circle cx="289.05" cy="331.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 43.1 × 19.2 mm</title></circle>
+<circle cx="191.40" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.8 × 18.5 mm</title></circle>
+<circle cx="202.25" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.5 × 18.5 mm</title></circle>
+<circle cx="211.55" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.1 × 17.6 mm</title></circle>
+<circle cx="258.05" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.1 × 17.5 mm</title></circle>
+<circle cx="172.80" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.6 × 17.5 mm</title></circle>
+<circle cx="244.10" cy="303.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.2 × 20.1 mm</title></circle>
+<circle cx="194.50" cy="415.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.0 × 16.5 mm</title></circle>
+<circle cx="236.35" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.7 × 17.9 mm</title></circle>
+<circle cx="244.10" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.2 × 17.1 mm</title></circle>
+<circle cx="250.30" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.6 × 17.2 mm</title></circle>
+<circle cx="118.55" cy="446.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 32.1 × 15.5 mm</title></circle>
+<circle cx="251.85" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.7 × 17.0 mm</title></circle>
+<circle cx="199.15" cy="406.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.3 × 16.8 mm</title></circle>
+<circle cx="225.50" cy="347.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.0 × 18.7 mm</title></circle>
+<circle cx="228.60" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.2 × 18.6 mm</title></circle>
+<circle cx="188.30" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.6 × 18.4 mm</title></circle>
+<circle cx="179.00" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.0 × 17.8 mm</title></circle>
+<circle cx="206.90" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.8 × 18.1 mm</title></circle>
+<circle cx="179.00" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.0 × 17.1 mm</title></circle>
+<circle cx="264.25" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.5 × 18.5 mm</title></circle>
+<circle cx="335.55" cy="517.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.1 × 13.2 mm</title></circle>
+<circle cx="396.00" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.0 × 16.3 mm</title></circle>
+<circle cx="375.85" cy="489.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.7 × 14.1 mm</title></circle>
+<circle cx="396.00" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.0 × 15.2 mm</title></circle>
+<circle cx="358.80" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 47.6 × 14.5 mm</title></circle>
+<circle cx="341.75" cy="508.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.5 × 13.5 mm</title></circle>
+<circle cx="324.70" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.4 × 14.6 mm</title></circle>
+<circle cx="344.85" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.7 × 15.3 mm</title></circle>
+<circle cx="292.15" cy="511.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 43.3 × 13.4 mm</title></circle>
+<circle cx="346.40" cy="449.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.8 × 15.4 mm</title></circle>
+<circle cx="254.95" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 40.9 × 13.7 mm</title></circle>
+<circle cx="380.50" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 49.0 × 16.1 mm</title></circle>
+<circle cx="326.25" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.5 × 13.7 mm</title></circle>
+<circle cx="371.20" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.4 × 14.6 mm</title></circle>
+<circle cx="330.90" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.8 × 14.6 mm</title></circle>
+<circle cx="385.15" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 49.3 × 15.7 mm</title></circle>
+<circle cx="272.00" cy="508.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 42.0 × 13.5 mm</title></circle>
+<circle cx="383.60" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 49.2 × 15.2 mm</title></circle>
+<circle cx="337.10" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.2 × 14.5 mm</title></circle>
+<circle cx="375.85" cy="458.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.7 × 15.1 mm</title></circle>
+<circle cx="399.10" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.2 × 14.3 mm</title></circle>
+<circle cx="320.05" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.1 × 14.5 mm</title></circle>
+<circle cx="341.75" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.5 × 14.5 mm</title></circle>
+<circle cx="338.65" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.3 × 15.8 mm</title></circle>
+<circle cx="285.95" cy="520.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 42.9 × 13.1 mm</title></circle>
+<circle cx="335.55" cy="458.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.1 × 15.1 mm</title></circle>
+<circle cx="310.75" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 44.5 × 14.3 mm</title></circle>
+<circle cx="361.90" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 47.8 × 15.0 mm</title></circle>
+<circle cx="368.10" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.2 × 14.3 mm</title></circle>
+<circle cx="396.00" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.0 × 15.3 mm</title></circle>
+<circle cx="354.15" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 47.3 × 15.3 mm</title></circle>
+<circle cx="284.40" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 42.8 × 14.2 mm</title></circle>
+<circle cx="320.05" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.1 × 14.5 mm</title></circle>
+<circle cx="544.80" cy="400.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 59.6 × 17.0 mm</title></circle>
+<circle cx="382.05" cy="468.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.1 × 14.8 mm</title></circle>
+<circle cx="371.20" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.4 × 16.3 mm</title></circle>
+<circle cx="281.30" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 42.6 × 13.7 mm</title></circle>
+<circle cx="309.20" cy="390.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 44.4 × 17.3 mm</title></circle>
+<circle cx="303.00" cy="505.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 44.0 × 13.6 mm</title></circle>
+<circle cx="375.85" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.7 × 15.7 mm</title></circle>
+<circle cx="282.85" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 42.7 × 13.7 mm</title></circle>
+<circle cx="389.80" cy="431.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.6 × 16.0 mm</title></circle>
+<circle cx="323.15" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.3 × 13.7 mm</title></circle>
+<circle cx="389.80" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.6 × 15.0 mm</title></circle>
+<circle cx="403.75" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.5 × 15.9 mm</title></circle>
+<circle cx="296.80" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.6 × 13.9 mm</title></circle>
+<circle cx="326.25" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.5 × 13.9 mm</title></circle>
+<circle cx="403.75" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.5 × 15.9 mm</title></circle>
+<circle cx="316.95" cy="514.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 44.9 × 13.3 mm</title></circle>
+<circle cx="321.60" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.2 × 15.8 mm</title></circle>
+<circle cx="343.30" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.6 × 14.2 mm</title></circle>
+<circle cx="372.75" cy="489.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.5 × 14.1 mm</title></circle>
+<circle cx="320.05" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.1 × 14.4 mm</title></circle>
+<circle cx="397.55" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.1 × 15.0 mm</title></circle>
+<circle cx="341.75" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.5 × 14.4 mm</title></circle>
+<circle cx="318.50" cy="449.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.0 × 15.4 mm</title></circle>
+<circle cx="299.90" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.8 × 13.9 mm</title></circle>
+<circle cx="326.25" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.5 × 15.0 mm</title></circle>
+<circle cx="290.60" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.2 × 14.5 mm</title></circle>
+<circle cx="402.20" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.4 × 15.3 mm</title></circle>
+<circle cx="323.15" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.3 × 13.8 mm</title></circle>
+<circle cx="337.10" cy="465.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.2 × 14.9 mm</title></circle>
+<circle cx="329.35" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.7 × 13.9 mm</title></circle>
+<circle cx="462.65" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 54.3 × 15.7 mm</title></circle>
+<circle cx="330.90" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.8 × 14.2 mm</title></circle>
+<circle cx="392.90" cy="406.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.8 × 16.8 mm</title></circle>
+<circle cx="337.10" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.2 × 14.4 mm</title></circle>
+<circle cx="388.25" cy="424.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.5 × 16.2 mm</title></circle>
+<circle cx="295.25" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.5 × 14.2 mm</title></circle>
+<circle cx="406.85" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.7 × 15.0 mm</title></circle>
+<circle cx="360.35" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 47.7 × 15.0 mm</title></circle>
+<circle cx="340.20" cy="443.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.4 × 15.6 mm</title></circle>
+<circle cx="368.10" cy="443.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.2 × 15.6 mm</title></circle>
+<circle cx="341.75" cy="468.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.5 × 14.8 mm</title></circle>
+<circle cx="340.20" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.4 × 15.0 mm</title></circle>
+<circle cx="374.30" cy="431.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.6 × 16.0 mm</title></circle>
+<circle cx="357.25" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 47.5 × 14.2 mm</title></circle>
+<circle cx="413.05" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 51.1 × 16.3 mm</title></circle>
+<circle cx="321.60" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.2 × 13.8 mm</title></circle>
+<circle cx="321.60" cy="418.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.2 × 16.4 mm</title></circle>
+<circle cx="382.05" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.1 × 14.5 mm</title></circle>
+<circle cx="434.75" cy="443.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 52.5 × 15.6 mm</title></circle>
+<circle cx="355.70" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.4 × 14.6 mm</title></circle>
+<circle cx="396.00" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.0 × 15.9 mm</title></circle>
+<circle cx="316.95" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 44.9 × 13.8 mm</title></circle>
+<circle cx="408.40" cy="390.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.8 × 17.3 mm</title></circle>
+<circle cx="293.70" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 43.4 × 14.4 mm</title></circle>
+<circle cx="416.15" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 51.3 × 14.2 mm</title></circle>
+<circle cx="357.25" cy="493.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.5 × 14.0 mm</title></circle>
+<circle cx="428.55" cy="400.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 52.1 × 17.0 mm</title></circle>
+<circle cx="357.25" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.5 × 15.0 mm</title></circle>
+<circle cx="430.10" cy="396.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 52.2 × 17.1 mm</title></circle>
+<circle cx="326.25" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 45.5 × 14.5 mm</title></circle>
+<circle cx="388.25" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.5 × 16.1 mm</title></circle>
+<circle cx="310.75" cy="471.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 44.5 × 14.7 mm</title></circle>
+<circle cx="408.40" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.8 × 15.7 mm</title></circle>
+<circle cx="386.70" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.4 × 15.8 mm</title></circle>
+<circle cx="347.95" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.9 × 14.6 mm</title></circle>
+<circle cx="371.20" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.4 × 14.4 mm</title></circle>
+<circle cx="413.05" cy="415.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 51.1 × 16.5 mm</title></circle>
+<circle cx="372.75" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.5 × 15.0 mm</title></circle>
+<circle cx="487.45" cy="400.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 55.9 × 17.0 mm</title></circle>
+<circle cx="352.60" cy="446.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.2 × 15.5 mm</title></circle>
+<circle cx="382.05" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.1 × 15.0 mm</title></circle>
+<circle cx="354.15" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.3 × 13.8 mm</title></circle>
+<circle cx="346.40" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.8 × 16.1 mm</title></circle>
+<circle cx="267.35" cy="471.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 41.7 × 14.7 mm</title></circle>
+<circle cx="448.70" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 53.4 × 15.8 mm</title></circle>
+<circle cx="292.15" cy="493.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 43.3 × 14.0 mm</title></circle>
+<circle cx="366.55" cy="458.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.1 × 15.1 mm</title></circle>
+<circle cx="403.75" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.5 × 15.2 mm</title></circle>
+<circle cx="392.90" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.8 × 15.9 mm</title></circle>
+<circle cx="295.25" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 43.5 × 15.2 mm</title></circle>
+<circle cx="419.25" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 51.5 × 16.3 mm</title></circle>
+<circle cx="337.10" cy="489.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.2 × 14.1 mm</title></circle>
+<circle cx="475.05" cy="431.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 55.1 × 16.0 mm</title></circle>
+<circle cx="310.75" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 44.5 × 15.7 mm</title></circle>
+<circle cx="377.40" cy="424.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.8 × 16.2 mm</title></circle>
+<circle cx="352.60" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.2 × 13.7 mm</title></circle>
+<circle cx="346.40" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.8 × 14.3 mm</title></circle>
+<circle cx="402.20" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.4 × 15.7 mm</title></circle>
+<circle cx="321.60" cy="468.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 45.2 × 14.8 mm</title></circle>
+<circle cx="394.45" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.9 × 16.1 mm</title></circle>
+<circle cx="341.75" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.5 × 17.9 mm</title></circle>
+<circle cx="396.00" cy="322.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.0 × 19.5 mm</title></circle>
+<circle cx="416.15" cy="331.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.3 × 19.2 mm</title></circle>
+<circle cx="324.70" cy="347.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 45.4 × 18.7 mm</title></circle>
+<circle cx="437.85" cy="313.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 52.7 × 19.8 mm</title></circle>
+<circle cx="321.60" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 45.2 × 17.8 mm</title></circle>
+<circle cx="335.55" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.1 × 18.2 mm</title></circle>
+<circle cx="416.15" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.3 × 18.2 mm</title></circle>
+<circle cx="334.00" cy="341.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.0 × 18.9 mm</title></circle>
+<circle cx="416.15" cy="310.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.3 × 19.9 mm</title></circle>
+<circle cx="343.30" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.6 × 17.8 mm</title></circle>
+<circle cx="422.35" cy="297.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.7 × 20.3 mm</title></circle>
+<circle cx="349.50" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 47.0 × 17.3 mm</title></circle>
+<circle cx="427.00" cy="365.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 52.0 × 18.1 mm</title></circle>
+<circle cx="332.45" cy="396.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 45.9 × 17.1 mm</title></circle>
+<circle cx="403.75" cy="319.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.5 × 19.6 mm</title></circle>
+<circle cx="400.65" cy="307.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.3 × 20.0 mm</title></circle>
+<circle cx="520.00" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 58.0 × 17.8 mm</title></circle>
+<circle cx="340.20" cy="350.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.4 × 18.6 mm</title></circle>
+<circle cx="383.60" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 49.2 × 18.2 mm</title></circle>
+<circle cx="278.20" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 42.4 × 17.3 mm</title></circle>
+<circle cx="372.75" cy="384.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 48.5 × 17.5 mm</title></circle>
+<circle cx="290.60" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 43.2 × 16.6 mm</title></circle>
+<circle cx="405.30" cy="325.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.6 × 19.4 mm</title></circle>
+<circle cx="344.85" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.7 × 17.9 mm</title></circle>
+<circle cx="427.00" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 52.0 × 19.0 mm</title></circle>
+<circle cx="403.75" cy="356.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 50.5 × 18.4 mm</title></circle>
+<circle cx="388.25" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 49.5 × 19.0 mm</title></circle>
+<circle cx="340.20" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 46.4 × 17.8 mm</title></circle>
+<circle cx="439.40" cy="307.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 52.8 × 20.0 mm</title></circle>
+<circle cx="254.95" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 40.9 × 16.6 mm</title></circle>
+<circle cx="461.10" cy="282.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 54.2 × 20.8 mm</title></circle>
+<circle cx="279.75" cy="409.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 42.5 × 16.7 mm</title></circle>
+<circle cx="411.50" cy="344.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 51.0 × 18.8 mm</title></circle>
+<circle cx="391.35" cy="350.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 49.7 × 18.6 mm</title></circle>
+<circle cx="357.25" cy="406.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 47.5 × 16.8 mm</title></circle>
+<circle cx="358.80" cy="359.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 47.6 × 18.3 mm</title></circle>
+<circle cx="427.00" cy="285.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 52.0 × 20.7 mm</title></circle>
+<circle cx="347.95" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 46.9 × 16.6 mm</title></circle>
+<circle cx="450.25" cy="310.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 53.5 × 19.9 mm</title></circle>
+<circle cx="380.50" cy="322.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 49.0 × 19.5 mm</title></circle>
+<circle cx="337.10" cy="384.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 46.2 × 17.5 mm</title></circle>
+<circle cx="409.95" cy="334.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 50.9 × 19.1 mm</title></circle>
+<circle cx="326.25" cy="400.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 45.5 × 17.0 mm</title></circle>
+<circle cx="409.95" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.9 × 17.9 mm</title></circle>
+<circle cx="408.40" cy="353.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.8 × 18.5 mm</title></circle>
+<circle cx="397.55" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.1 × 17.9 mm</title></circle>
+<circle cx="380.50" cy="319.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.0 × 19.6 mm</title></circle>
+<circle cx="419.25" cy="347.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 51.5 × 18.7 mm</title></circle>
+<circle cx="392.90" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.8 × 17.3 mm</title></circle>
+<circle cx="366.55" cy="418.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 48.1 × 16.4 mm</title></circle>
+<circle cx="417.70" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 51.4 × 19.0 mm</title></circle>
+<circle cx="329.35" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.7 × 17.3 mm</title></circle>
+<circle cx="406.85" cy="316.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.7 × 19.7 mm</title></circle>
+<circle cx="279.75" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 42.5 × 17.3 mm</title></circle>
+<circle cx="430.10" cy="344.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 52.2 × 18.8 mm</title></circle>
+<circle cx="321.60" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.2 × 16.6 mm</title></circle>
+<circle cx="385.15" cy="310.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.3 × 19.9 mm</title></circle>
+<circle cx="399.10" cy="344.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.2 × 18.8 mm</title></circle>
+<circle cx="327.80" cy="325.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.6 × 19.4 mm</title></circle>
+<circle cx="425.45" cy="322.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 51.9 × 19.5 mm</title></circle>
+<circle cx="346.40" cy="415.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 46.8 × 16.5 mm</title></circle>
+<circle cx="329.35" cy="400.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.7 × 17.0 mm</title></circle>
+<circle cx="485.90" cy="313.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 55.8 × 19.8 mm</title></circle>
+<circle cx="295.25" cy="365.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 43.5 × 18.1 mm</title></circle>
+<circle cx="389.80" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.6 × 18.2 mm</title></circle>
+<circle cx="408.40" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.8 × 19.0 mm</title></circle>
+<circle cx="399.10" cy="347.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.2 × 18.7 mm</title></circle>
+<line x1="118.55" y1="364.16" x2="544.80" y2="436.64" stroke="white" stroke-width="7" stroke-linecap="round"/>
+<line x1="118.55" y1="364.16" x2="544.80" y2="436.64" stroke="#172f46" stroke-width="3.8" stroke-linecap="round"/>
+<text x="671" y="218" font-size="21" fill="#172f46" font-weight="700" text-anchor="start">Separate fits by species</text>
+<rect x="671" y="245" width="496" height="310" fill="white"/>
+<line x1="671.00" y1="245.00" x2="671.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="671.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">30</text>
+<line x1="748.50" y1="245.00" x2="748.50" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="748.5" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">35</text>
+<line x1="826.00" y1="245.00" x2="826.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="826.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">40</text>
+<line x1="903.50" y1="245.00" x2="903.50" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="903.5" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">45</text>
+<line x1="981.00" y1="245.00" x2="981.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="981.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">50</text>
+<line x1="1058.50" y1="245.00" x2="1058.50" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="1058.5" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">55</text>
+<line x1="1136.00" y1="245.00" x2="1136.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="1136.0" y="580" font-size="15" fill="#485e71" font-weight="400" text-anchor="middle">60</text>
+<line x1="671.00" y1="555.00" x2="1167.00" y2="555.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="659" y="560" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">12</text>
+<line x1="671.00" y1="493.00" x2="1167.00" y2="493.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="659" y="498" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">14</text>
+<line x1="671.00" y1="431.00" x2="1167.00" y2="431.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="659" y="436" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">16</text>
+<line x1="671.00" y1="369.00" x2="1167.00" y2="369.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="659" y="374" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">18</text>
+<line x1="671.00" y1="307.00" x2="1167.00" y2="307.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="659" y="312" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">20</text>
+<line x1="671.00" y1="245.00" x2="1167.00" y2="245.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="659" y="250" font-size="15" fill="#485e71" font-weight="400" text-anchor="end">22</text>
+<text x="919" y="609" font-size="16" fill="#485e71" font-weight="400" text-anchor="middle">Bill length (mm)</text>
+<text transform="translate(620,400) rotate(-90)" text-anchor="middle" font-size="16" fill="#485e71">Bill depth (mm)</text>
+<circle cx="812.05" cy="347.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.1 × 18.7 mm</title></circle>
+<circle cx="818.25" cy="387.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.5 × 17.4 mm</title></circle>
+<circle cx="830.65" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.3 × 18.0 mm</title></circle>
+<circle cx="774.85" cy="328.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.7 × 19.3 mm</title></circle>
+<circle cx="815.15" cy="288.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.3 × 20.6 mm</title></circle>
+<circle cx="808.95" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.9 × 17.8 mm</title></circle>
+<circle cx="813.60" cy="319.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.2 × 19.6 mm</title></circle>
+<circle cx="734.55" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 34.1 × 18.1 mm</title></circle>
+<circle cx="857.00" cy="300.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.0 × 20.2 mm</title></circle>
+<circle cx="791.90" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.8 × 17.1 mm</title></circle>
+<circle cx="791.90" cy="390.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.8 × 17.3 mm</title></circle>
+<circle cx="843.05" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 41.1 × 17.6 mm</title></circle>
+<circle cx="804.30" cy="269.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.6 × 21.2 mm</title></circle>
+<circle cx="742.30" cy="272.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 34.6 × 21.1 mm</title></circle>
+<circle cx="773.30" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.6 × 17.8 mm</title></circle>
+<circle cx="805.85" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.7 × 19.0 mm</title></circle>
+<circle cx="864.75" cy="285.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.5 × 20.7 mm</title></circle>
+<circle cx="739.20" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 34.4 × 18.4 mm</title></circle>
+<circle cx="919.00" cy="260.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 46.0 × 21.5 mm</title></circle>
+<circle cx="791.90" cy="359.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.8 × 18.3 mm</title></circle>
+<circle cx="790.35" cy="347.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.7 × 18.7 mm</title></circle>
+<circle cx="762.45" cy="331.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 35.9 × 19.2 mm</title></circle>
+<circle cx="798.10" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.2 × 18.1 mm</title></circle>
+<circle cx="807.40" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.8 × 17.2 mm</title></circle>
+<circle cx="753.15" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 35.3 × 18.9 mm</title></circle>
+<circle cx="835.30" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.6 × 18.6 mm</title></circle>
+<circle cx="833.75" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.5 × 17.9 mm</title></circle>
+<circle cx="793.45" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.9 × 18.6 mm</title></circle>
+<circle cx="833.75" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.5 × 18.9 mm</title></circle>
+<circle cx="818.25" cy="409.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.5 × 16.7 mm</title></circle>
+<circle cx="782.60" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.2 × 18.1 mm</title></circle>
+<circle cx="818.25" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.5 × 17.8 mm</title></circle>
+<circle cx="839.95" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.9 × 18.9 mm</title></circle>
+<circle cx="770.20" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.4 × 17.0 mm</title></circle>
+<circle cx="813.60" cy="272.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.2 × 21.1 mm</title></circle>
+<circle cx="807.40" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 38.8 × 20.0 mm</title></circle>
+<circle cx="860.10" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.2 × 18.5 mm</title></circle>
+<circle cx="788.80" cy="328.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.6 × 19.3 mm</title></circle>
+<circle cx="822.90" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.8 × 19.1 mm</title></circle>
+<circle cx="771.75" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.5 × 18.0 mm</title></circle>
+<circle cx="838.40" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 40.8 × 18.4 mm</title></circle>
+<circle cx="764.00" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.0 × 18.5 mm</title></circle>
+<circle cx="889.55" cy="316.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 44.1 × 19.7 mm</title></circle>
+<circle cx="779.50" cy="403.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.0 × 16.9 mm</title></circle>
+<circle cx="819.80" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 39.6 × 18.8 mm</title></circle>
+<circle cx="843.05" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 41.1 × 19.0 mm</title></circle>
+<circle cx="787.25" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 37.5 × 18.9 mm</title></circle>
+<circle cx="764.00" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 36.0 × 17.9 mm</title></circle>
+<circle cx="861.65" cy="269.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2007 · 42.3 × 21.2 mm</title></circle>
+<circle cx="819.80" cy="378.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.6 × 17.7 mm</title></circle>
+<circle cx="827.55" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.1 × 18.9 mm</title></circle>
+<circle cx="748.50" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.0 × 17.9 mm</title></circle>
+<circle cx="857.00" cy="322.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.0 × 19.5 mm</title></circle>
+<circle cx="740.75" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 34.5 × 18.1 mm</title></circle>
+<circle cx="847.70" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.4 × 18.6 mm</title></circle>
+<circle cx="810.50" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.0 × 17.5 mm</title></circle>
+<circle cx="835.30" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.6 × 18.8 mm</title></circle>
+<circle cx="771.75" cy="412.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.5 × 16.6 mm</title></circle>
+<circle cx="788.80" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.6 × 19.1 mm</title></circle>
+<circle cx="759.35" cy="403.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.7 × 16.9 mm</title></circle>
+<circle cx="846.15" cy="272.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.3 × 21.1 mm</title></circle>
+<circle cx="788.80" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.6 × 17.0 mm</title></circle>
+<circle cx="843.05" cy="362.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.1 × 18.2 mm</title></circle>
+<circle cx="770.20" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.4 × 17.1 mm</title></circle>
+<circle cx="850.80" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.6 × 18.0 mm</title></circle>
+<circle cx="756.25" cy="424.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.5 × 16.2 mm</title></circle>
+<circle cx="843.05" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.1 × 19.1 mm</title></circle>
+<circle cx="762.45" cy="412.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.9 × 16.6 mm</title></circle>
+<circle cx="853.90" cy="325.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.8 × 19.4 mm</title></circle>
+<circle cx="725.25" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 33.5 × 19.0 mm</title></circle>
+<circle cx="821.35" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.7 × 18.4 mm</title></circle>
+<circle cx="819.80" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.6 × 17.2 mm</title></circle>
+<circle cx="915.90" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 45.8 × 18.9 mm</title></circle>
+<circle cx="756.25" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.5 × 17.5 mm</title></circle>
+<circle cx="869.40" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.8 × 18.5 mm</title></circle>
+<circle cx="839.95" cy="406.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.9 × 16.8 mm</title></circle>
+<circle cx="782.60" cy="325.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.2 × 19.4 mm</title></circle>
+<circle cx="767.10" cy="427.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.2 × 16.1 mm</title></circle>
+<circle cx="858.55" cy="334.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.1 × 19.1 mm</title></circle>
+<circle cx="742.30" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 34.6 × 17.2 mm</title></circle>
+<circle cx="870.95" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 42.9 × 17.6 mm</title></circle>
+<circle cx="774.85" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.7 × 18.8 mm</title></circle>
+<circle cx="750.05" cy="325.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.1 × 19.4 mm</title></circle>
+<circle cx="784.15" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 37.3 × 17.8 mm</title></circle>
+<circle cx="846.15" cy="297.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.3 × 20.3 mm</title></circle>
+<circle cx="768.65" cy="322.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.3 × 19.5 mm</title></circle>
+<circle cx="777.95" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.9 × 18.6 mm</title></circle>
+<circle cx="799.65" cy="331.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 38.3 × 19.2 mm</title></circle>
+<circle cx="808.95" cy="344.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 38.9 × 18.8 mm</title></circle>
+<circle cx="759.35" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 35.7 × 18.0 mm</title></circle>
+<circle cx="843.05" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 41.1 × 18.1 mm</title></circle>
+<circle cx="733.00" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 34.0 × 17.1 mm</title></circle>
+<circle cx="819.80" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 39.6 × 18.1 mm</title></circle>
+<circle cx="767.10" cy="390.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 36.2 × 17.3 mm</title></circle>
+<circle cx="838.40" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.8 × 18.9 mm</title></circle>
+<circle cx="796.55" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 38.1 × 18.6 mm</title></circle>
+<circle cx="830.65" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 40.3 × 18.5 mm</title></circle>
+<circle cx="719.05" cy="427.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 33.1 × 16.1 mm</title></circle>
+<circle cx="875.60" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2008 · 43.2 × 18.5 mm</title></circle>
+<circle cx="748.50" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.0 × 17.9 mm</title></circle>
+<circle cx="841.50" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.0 × 20.0 mm</title></circle>
+<circle cx="790.35" cy="431.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.7 × 16.0 mm</title></circle>
+<circle cx="791.90" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.8 × 20.0 mm</title></circle>
+<circle cx="793.45" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.9 × 18.6 mm</title></circle>
+<circle cx="821.35" cy="341.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.7 × 18.9 mm</title></circle>
+<circle cx="804.30" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.6 × 17.2 mm</title></circle>
+<circle cx="798.10" cy="307.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.2 × 20.0 mm</title></circle>
+<circle cx="796.55" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.1 × 17.0 mm</title></circle>
+<circle cx="875.60" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 43.2 × 19.0 mm</title></circle>
+<circle cx="796.55" cy="415.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.1 × 16.5 mm</title></circle>
+<circle cx="912.80" cy="297.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 45.6 × 20.3 mm</title></circle>
+<circle cx="821.35" cy="378.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.7 × 17.7 mm</title></circle>
+<circle cx="860.10" cy="322.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 42.2 × 19.5 mm</title></circle>
+<circle cx="819.80" cy="285.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.6 × 20.7 mm</title></circle>
+<circle cx="867.85" cy="359.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 42.7 × 18.3 mm</title></circle>
+<circle cx="804.30" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.6 × 17.0 mm</title></circle>
+<circle cx="784.15" cy="291.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.3 × 20.5 mm</title></circle>
+<circle cx="759.35" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.7 × 17.0 mm</title></circle>
+<circle cx="843.05" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.1 × 18.6 mm</title></circle>
+<circle cx="767.10" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.2 × 17.2 mm</title></circle>
+<circle cx="790.35" cy="313.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.7 × 19.8 mm</title></circle>
+<circle cx="829.10" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.2 × 17.0 mm</title></circle>
+<circle cx="847.70" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.4 × 18.5 mm</title></circle>
+<circle cx="751.60" cy="434.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.2 × 15.9 mm</title></circle>
+<circle cx="835.30" cy="338.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.6 × 19.0 mm</title></circle>
+<circle cx="807.40" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.8 × 17.6 mm</title></circle>
+<circle cx="849.25" cy="359.70" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.5 × 18.3 mm</title></circle>
+<circle cx="810.50" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.0 × 17.1 mm</title></circle>
+<circle cx="889.55" cy="369.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 44.1 × 18.0 mm</title></circle>
+<circle cx="802.75" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.5 × 17.9 mm</title></circle>
+<circle cx="874.05" cy="331.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 43.1 × 19.2 mm</title></circle>
+<circle cx="776.40" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.8 × 18.5 mm</title></circle>
+<circle cx="787.25" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.5 × 18.5 mm</title></circle>
+<circle cx="796.55" cy="381.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 38.1 × 17.6 mm</title></circle>
+<circle cx="843.05" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.1 × 17.5 mm</title></circle>
+<circle cx="757.80" cy="384.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 35.6 × 17.5 mm</title></circle>
+<circle cx="829.10" cy="303.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.2 × 20.1 mm</title></circle>
+<circle cx="779.50" cy="415.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.0 × 16.5 mm</title></circle>
+<circle cx="821.35" cy="372.10" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.7 × 17.9 mm</title></circle>
+<circle cx="829.10" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.2 × 17.1 mm</title></circle>
+<circle cx="835.30" cy="393.80" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.6 × 17.2 mm</title></circle>
+<circle cx="703.55" cy="446.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 32.1 × 15.5 mm</title></circle>
+<circle cx="836.85" cy="400.00" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 40.7 × 17.0 mm</title></circle>
+<circle cx="784.15" cy="406.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.3 × 16.8 mm</title></circle>
+<circle cx="810.50" cy="347.30" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.0 × 18.7 mm</title></circle>
+<circle cx="813.60" cy="350.40" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 39.2 × 18.6 mm</title></circle>
+<circle cx="773.30" cy="356.60" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.6 × 18.4 mm</title></circle>
+<circle cx="764.00" cy="375.20" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.0 × 17.8 mm</title></circle>
+<circle cx="791.90" cy="365.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 37.8 × 18.1 mm</title></circle>
+<circle cx="764.00" cy="396.90" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 36.0 × 17.1 mm</title></circle>
+<circle cx="849.25" cy="353.50" r="4" fill="#047d71" fill-opacity="0.56" stroke="#047d71" stroke-width=".6"><title>Adélie, 2009 · 41.5 × 18.5 mm</title></circle>
+<circle cx="920.55" cy="517.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.1 × 13.2 mm</title></circle>
+<circle cx="981.00" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.0 × 16.3 mm</title></circle>
+<circle cx="960.85" cy="489.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.7 × 14.1 mm</title></circle>
+<circle cx="981.00" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.0 × 15.2 mm</title></circle>
+<circle cx="943.80" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 47.6 × 14.5 mm</title></circle>
+<circle cx="926.75" cy="508.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.5 × 13.5 mm</title></circle>
+<circle cx="909.70" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.4 × 14.6 mm</title></circle>
+<circle cx="929.85" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.7 × 15.3 mm</title></circle>
+<circle cx="877.15" cy="511.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 43.3 × 13.4 mm</title></circle>
+<circle cx="931.40" cy="449.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.8 × 15.4 mm</title></circle>
+<circle cx="839.95" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 40.9 × 13.7 mm</title></circle>
+<circle cx="965.50" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 49.0 × 16.1 mm</title></circle>
+<circle cx="911.25" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.5 × 13.7 mm</title></circle>
+<circle cx="956.20" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.4 × 14.6 mm</title></circle>
+<circle cx="915.90" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.8 × 14.6 mm</title></circle>
+<circle cx="970.15" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 49.3 × 15.7 mm</title></circle>
+<circle cx="857.00" cy="508.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 42.0 × 13.5 mm</title></circle>
+<circle cx="968.60" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 49.2 × 15.2 mm</title></circle>
+<circle cx="922.10" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.2 × 14.5 mm</title></circle>
+<circle cx="960.85" cy="458.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.7 × 15.1 mm</title></circle>
+<circle cx="984.10" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.2 × 14.3 mm</title></circle>
+<circle cx="905.05" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.1 × 14.5 mm</title></circle>
+<circle cx="926.75" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.5 × 14.5 mm</title></circle>
+<circle cx="923.65" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.3 × 15.8 mm</title></circle>
+<circle cx="870.95" cy="520.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 42.9 × 13.1 mm</title></circle>
+<circle cx="920.55" cy="458.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 46.1 × 15.1 mm</title></circle>
+<circle cx="895.75" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 44.5 × 14.3 mm</title></circle>
+<circle cx="946.90" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 47.8 × 15.0 mm</title></circle>
+<circle cx="953.10" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 48.2 × 14.3 mm</title></circle>
+<circle cx="981.00" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 50.0 × 15.3 mm</title></circle>
+<circle cx="939.15" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 47.3 × 15.3 mm</title></circle>
+<circle cx="869.40" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 42.8 × 14.2 mm</title></circle>
+<circle cx="905.05" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 45.1 × 14.5 mm</title></circle>
+<circle cx="1129.80" cy="400.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2007 · 59.6 × 17.0 mm</title></circle>
+<circle cx="967.05" cy="468.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.1 × 14.8 mm</title></circle>
+<circle cx="956.20" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.4 × 16.3 mm</title></circle>
+<circle cx="866.30" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 42.6 × 13.7 mm</title></circle>
+<circle cx="894.20" cy="390.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 44.4 × 17.3 mm</title></circle>
+<circle cx="888.00" cy="505.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 44.0 × 13.6 mm</title></circle>
+<circle cx="960.85" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.7 × 15.7 mm</title></circle>
+<circle cx="867.85" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 42.7 × 13.7 mm</title></circle>
+<circle cx="974.80" cy="431.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.6 × 16.0 mm</title></circle>
+<circle cx="908.15" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.3 × 13.7 mm</title></circle>
+<circle cx="974.80" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.6 × 15.0 mm</title></circle>
+<circle cx="988.75" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.5 × 15.9 mm</title></circle>
+<circle cx="881.80" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.6 × 13.9 mm</title></circle>
+<circle cx="911.25" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.5 × 13.9 mm</title></circle>
+<circle cx="988.75" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.5 × 15.9 mm</title></circle>
+<circle cx="901.95" cy="514.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 44.9 × 13.3 mm</title></circle>
+<circle cx="906.60" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.2 × 15.8 mm</title></circle>
+<circle cx="928.30" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.6 × 14.2 mm</title></circle>
+<circle cx="957.75" cy="489.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.5 × 14.1 mm</title></circle>
+<circle cx="905.05" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.1 × 14.4 mm</title></circle>
+<circle cx="982.55" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.1 × 15.0 mm</title></circle>
+<circle cx="926.75" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.5 × 14.4 mm</title></circle>
+<circle cx="903.50" cy="449.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.0 × 15.4 mm</title></circle>
+<circle cx="884.90" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.8 × 13.9 mm</title></circle>
+<circle cx="911.25" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.5 × 15.0 mm</title></circle>
+<circle cx="875.60" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.2 × 14.5 mm</title></circle>
+<circle cx="987.20" cy="452.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.4 × 15.3 mm</title></circle>
+<circle cx="908.15" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.3 × 13.8 mm</title></circle>
+<circle cx="922.10" cy="465.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.2 × 14.9 mm</title></circle>
+<circle cx="914.35" cy="496.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.7 × 13.9 mm</title></circle>
+<circle cx="1047.65" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 54.3 × 15.7 mm</title></circle>
+<circle cx="915.90" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.8 × 14.2 mm</title></circle>
+<circle cx="977.90" cy="406.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.8 × 16.8 mm</title></circle>
+<circle cx="922.10" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.2 × 14.4 mm</title></circle>
+<circle cx="973.25" cy="424.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 49.5 × 16.2 mm</title></circle>
+<circle cx="880.25" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 43.5 × 14.2 mm</title></circle>
+<circle cx="991.85" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 50.7 × 15.0 mm</title></circle>
+<circle cx="945.35" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 47.7 × 15.0 mm</title></circle>
+<circle cx="925.20" cy="443.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.4 × 15.6 mm</title></circle>
+<circle cx="953.10" cy="443.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.2 × 15.6 mm</title></circle>
+<circle cx="926.75" cy="468.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.5 × 14.8 mm</title></circle>
+<circle cx="925.20" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 46.4 × 15.0 mm</title></circle>
+<circle cx="959.30" cy="431.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 48.6 × 16.0 mm</title></circle>
+<circle cx="942.25" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 47.5 × 14.2 mm</title></circle>
+<circle cx="998.05" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 51.1 × 16.3 mm</title></circle>
+<circle cx="906.60" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.2 × 13.8 mm</title></circle>
+<circle cx="906.60" cy="418.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2008 · 45.2 × 16.4 mm</title></circle>
+<circle cx="967.05" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.1 × 14.5 mm</title></circle>
+<circle cx="1019.75" cy="443.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 52.5 × 15.6 mm</title></circle>
+<circle cx="940.70" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.4 × 14.6 mm</title></circle>
+<circle cx="981.00" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.0 × 15.9 mm</title></circle>
+<circle cx="901.95" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 44.9 × 13.8 mm</title></circle>
+<circle cx="993.40" cy="390.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.8 × 17.3 mm</title></circle>
+<circle cx="878.70" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 43.4 × 14.4 mm</title></circle>
+<circle cx="1001.15" cy="486.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 51.3 × 14.2 mm</title></circle>
+<circle cx="942.25" cy="493.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.5 × 14.0 mm</title></circle>
+<circle cx="1013.55" cy="400.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 52.1 × 17.0 mm</title></circle>
+<circle cx="942.25" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.5 × 15.0 mm</title></circle>
+<circle cx="1015.10" cy="396.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 52.2 × 17.1 mm</title></circle>
+<circle cx="911.25" cy="477.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 45.5 × 14.5 mm</title></circle>
+<circle cx="973.25" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.5 × 16.1 mm</title></circle>
+<circle cx="895.75" cy="471.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 44.5 × 14.7 mm</title></circle>
+<circle cx="993.40" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.8 × 15.7 mm</title></circle>
+<circle cx="971.70" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.4 × 15.8 mm</title></circle>
+<circle cx="932.95" cy="474.40" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.9 × 14.6 mm</title></circle>
+<circle cx="956.20" cy="480.60" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.4 × 14.4 mm</title></circle>
+<circle cx="998.05" cy="415.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 51.1 × 16.5 mm</title></circle>
+<circle cx="957.75" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.5 × 15.0 mm</title></circle>
+<circle cx="1072.45" cy="400.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 55.9 × 17.0 mm</title></circle>
+<circle cx="937.60" cy="446.50" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.2 × 15.5 mm</title></circle>
+<circle cx="967.05" cy="462.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.1 × 15.0 mm</title></circle>
+<circle cx="939.15" cy="499.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.3 × 13.8 mm</title></circle>
+<circle cx="931.40" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.8 × 16.1 mm</title></circle>
+<circle cx="852.35" cy="471.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 41.7 × 14.7 mm</title></circle>
+<circle cx="1033.70" cy="437.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 53.4 × 15.8 mm</title></circle>
+<circle cx="877.15" cy="493.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 43.3 × 14.0 mm</title></circle>
+<circle cx="951.55" cy="458.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.1 × 15.1 mm</title></circle>
+<circle cx="988.75" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.5 × 15.2 mm</title></circle>
+<circle cx="977.90" cy="434.10" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.8 × 15.9 mm</title></circle>
+<circle cx="880.25" cy="455.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 43.5 × 15.2 mm</title></circle>
+<circle cx="1004.25" cy="421.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 51.5 × 16.3 mm</title></circle>
+<circle cx="922.10" cy="489.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.2 × 14.1 mm</title></circle>
+<circle cx="1060.05" cy="431.00" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 55.1 × 16.0 mm</title></circle>
+<circle cx="895.75" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 44.5 × 15.7 mm</title></circle>
+<circle cx="962.40" cy="424.80" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 48.8 × 16.2 mm</title></circle>
+<circle cx="937.60" cy="502.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 47.2 × 13.7 mm</title></circle>
+<circle cx="931.40" cy="483.70" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 46.8 × 14.3 mm</title></circle>
+<circle cx="987.20" cy="440.30" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 50.4 × 15.7 mm</title></circle>
+<circle cx="906.60" cy="468.20" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 45.2 × 14.8 mm</title></circle>
+<circle cx="979.45" cy="427.90" r="4" fill="#5650ac" fill-opacity="0.56" stroke="#5650ac" stroke-width=".6"><title>Gentoo, 2009 · 49.9 × 16.1 mm</title></circle>
+<circle cx="926.75" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.5 × 17.9 mm</title></circle>
+<circle cx="981.00" cy="322.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.0 × 19.5 mm</title></circle>
+<circle cx="1001.15" cy="331.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.3 × 19.2 mm</title></circle>
+<circle cx="909.70" cy="347.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 45.4 × 18.7 mm</title></circle>
+<circle cx="1022.85" cy="313.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 52.7 × 19.8 mm</title></circle>
+<circle cx="906.60" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 45.2 × 17.8 mm</title></circle>
+<circle cx="920.55" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.1 × 18.2 mm</title></circle>
+<circle cx="1001.15" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.3 × 18.2 mm</title></circle>
+<circle cx="919.00" cy="341.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.0 × 18.9 mm</title></circle>
+<circle cx="1001.15" cy="310.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.3 × 19.9 mm</title></circle>
+<circle cx="928.30" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.6 × 17.8 mm</title></circle>
+<circle cx="1007.35" cy="297.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 51.7 × 20.3 mm</title></circle>
+<circle cx="934.50" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 47.0 × 17.3 mm</title></circle>
+<circle cx="1012.00" cy="365.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 52.0 × 18.1 mm</title></circle>
+<circle cx="917.45" cy="396.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 45.9 × 17.1 mm</title></circle>
+<circle cx="988.75" cy="319.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.5 × 19.6 mm</title></circle>
+<circle cx="985.65" cy="307.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.3 × 20.0 mm</title></circle>
+<circle cx="1105.00" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 58.0 × 17.8 mm</title></circle>
+<circle cx="925.20" cy="350.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.4 × 18.6 mm</title></circle>
+<circle cx="968.60" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 49.2 × 18.2 mm</title></circle>
+<circle cx="863.20" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 42.4 × 17.3 mm</title></circle>
+<circle cx="957.75" cy="384.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 48.5 × 17.5 mm</title></circle>
+<circle cx="875.60" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 43.2 × 16.6 mm</title></circle>
+<circle cx="990.30" cy="325.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 50.6 × 19.4 mm</title></circle>
+<circle cx="929.85" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 46.7 × 17.9 mm</title></circle>
+<circle cx="1012.00" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2007 · 52.0 × 19.0 mm</title></circle>
+<circle cx="988.75" cy="356.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 50.5 × 18.4 mm</title></circle>
+<circle cx="973.25" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 49.5 × 19.0 mm</title></circle>
+<circle cx="925.20" cy="375.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 46.4 × 17.8 mm</title></circle>
+<circle cx="1024.40" cy="307.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 52.8 × 20.0 mm</title></circle>
+<circle cx="839.95" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 40.9 × 16.6 mm</title></circle>
+<circle cx="1046.10" cy="282.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 54.2 × 20.8 mm</title></circle>
+<circle cx="864.75" cy="409.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 42.5 × 16.7 mm</title></circle>
+<circle cx="996.50" cy="344.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 51.0 × 18.8 mm</title></circle>
+<circle cx="976.35" cy="350.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 49.7 × 18.6 mm</title></circle>
+<circle cx="942.25" cy="406.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 47.5 × 16.8 mm</title></circle>
+<circle cx="943.80" cy="359.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 47.6 × 18.3 mm</title></circle>
+<circle cx="1012.00" cy="285.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 52.0 × 20.7 mm</title></circle>
+<circle cx="932.95" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 46.9 × 16.6 mm</title></circle>
+<circle cx="1035.25" cy="310.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 53.5 × 19.9 mm</title></circle>
+<circle cx="965.50" cy="322.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 49.0 × 19.5 mm</title></circle>
+<circle cx="922.10" cy="384.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 46.2 × 17.5 mm</title></circle>
+<circle cx="994.95" cy="334.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 50.9 × 19.1 mm</title></circle>
+<circle cx="911.25" cy="400.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2008 · 45.5 × 17.0 mm</title></circle>
+<circle cx="994.95" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.9 × 17.9 mm</title></circle>
+<circle cx="993.40" cy="353.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.8 × 18.5 mm</title></circle>
+<circle cx="982.55" cy="372.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.1 × 17.9 mm</title></circle>
+<circle cx="965.50" cy="319.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.0 × 19.6 mm</title></circle>
+<circle cx="1004.25" cy="347.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 51.5 × 18.7 mm</title></circle>
+<circle cx="977.90" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.8 × 17.3 mm</title></circle>
+<circle cx="951.55" cy="418.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 48.1 × 16.4 mm</title></circle>
+<circle cx="1002.70" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 51.4 × 19.0 mm</title></circle>
+<circle cx="914.35" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.7 × 17.3 mm</title></circle>
+<circle cx="991.85" cy="316.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.7 × 19.7 mm</title></circle>
+<circle cx="864.75" cy="390.70" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 42.5 × 17.3 mm</title></circle>
+<circle cx="1015.10" cy="344.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 52.2 × 18.8 mm</title></circle>
+<circle cx="906.60" cy="412.40" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.2 × 16.6 mm</title></circle>
+<circle cx="970.15" cy="310.10" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.3 × 19.9 mm</title></circle>
+<circle cx="984.10" cy="344.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.2 × 18.8 mm</title></circle>
+<circle cx="912.80" cy="325.60" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.6 × 19.4 mm</title></circle>
+<circle cx="1010.45" cy="322.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 51.9 × 19.5 mm</title></circle>
+<circle cx="931.40" cy="415.50" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 46.8 × 16.5 mm</title></circle>
+<circle cx="914.35" cy="400.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 45.7 × 17.0 mm</title></circle>
+<circle cx="1070.90" cy="313.20" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 55.8 × 19.8 mm</title></circle>
+<circle cx="880.25" cy="365.90" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 43.5 × 18.1 mm</title></circle>
+<circle cx="974.80" cy="362.80" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 49.6 × 18.2 mm</title></circle>
+<circle cx="993.40" cy="338.00" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.8 × 19.0 mm</title></circle>
+<circle cx="984.10" cy="347.30" r="4" fill="#b74712" fill-opacity="0.56" stroke="#b74712" stroke-width=".6"><title>Chinstrap, 2009 · 50.2 × 18.7 mm</title></circle>
+<line x1="703.55" y1="395.36" x2="919.00" y2="318.30" stroke="white" stroke-width="7" stroke-linecap="round"/>
+<line x1="703.55" y1="395.36" x2="919.00" y2="318.30" stroke="#047d71" stroke-width="3.8" stroke-linecap="round"/>
+<line x1="839.95" y1="410.61" x2="1105.00" y2="292.82" stroke="white" stroke-width="7" stroke-linecap="round"/>
+<line x1="839.95" y1="410.61" x2="1105.00" y2="292.82" stroke="#b74712" stroke-width="3.8" stroke-linecap="round"/>
+<line x1="839.95" y1="504.50" x2="1129.80" y2="385.75" stroke="white" stroke-width="7" stroke-linecap="round"/>
+<line x1="839.95" y1="504.50" x2="1129.80" y2="385.75" stroke="#5650ac" stroke-width="3.8" stroke-linecap="round"/>
+<text x="86" y="652" font-size="18" fill="#172f46" font-weight="700" text-anchor="start">Pooled slope   -0.085</text>
+<text x="639" y="652" font-size="16" fill="#047d71" font-weight="700" text-anchor="start">Adélie +0.179</text>
+<text x="810" y="652" font-size="16" fill="#b74712" font-weight="700" text-anchor="start">Chinstrap +0.222</text>
+<text x="1017" y="652" font-size="16" fill="#5650ac" font-weight="700" text-anchor="start">Gentoo +0.205</text>
+<line x1="42.00" y1="681.00" x2="1168.00" y2="681.00" stroke="#dce3e5" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="718" font-size="19" fill="#172f46" font-weight="700" text-anchor="start">After subtracting species means, the common within-species slope is +0.200.</text>
+<text x="42" y="750" font-size="16" fill="#485e71" font-weight="400" text-anchor="start">These are associations among adult birds. A fitted line does not describe growth in an individual.</text>
+<text x="42" y="778" font-size="14" fill="#485e71" font-weight="400" text-anchor="start">Source: Palmer Station LTER and K. Gorman via palmerpenguins (CC0). Overlapping points are retained.</text>
+</g>
+</svg>

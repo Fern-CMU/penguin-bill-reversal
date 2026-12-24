@@ -1,0 +1,14 @@
+{
+  "source_rows": 344,
+  "complete_pairs": 342,
+  "excluded_csv_lines": [
+    5,
+    273
+  ],
+  "sex_missing_in_pairs": 9,
+  "covariance_mm2": {
+    "within": 1.7358586072,
+    "between": -4.2626825017,
+    "total": -2.5268238945
+  }
+}
